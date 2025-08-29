@@ -12,6 +12,7 @@ import Login from './pages/auth/login/Login';
 import Register from './pages/auth/register/Register';
 import Dashboard from './pages/dashboard/Dashboard';
 import './styles/global.css';
+import './styles/landing.css';
 
 function App() {
   return (

@@ -10,6 +10,8 @@ const Navbar: React.FC = () => {
         <li><Link to="/products">Produtos</Link></li>
         <li><Link to="/sales">Vendas</Link></li>
         <li><Link to="/login">Login</Link></li>
+        <li><a href="#solutions">Soluções</a></li>
+        <li><a href="#pricing">Preços</a></li>
       </ul>
     </nav>
   );
